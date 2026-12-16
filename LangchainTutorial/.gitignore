@@ -1,0 +1,41 @@
+# --- API Keys & Environment Variables (CRITICAL) ---
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# --- Python Virtual Environments ---
+venv/
+.venv/
+env/
+ENV/
+
+# --- Python Bytecode & Caches ---
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# --- Jupyter Notebooks ---
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/*
+
+# --- Local Vector Stores & Databases (Chroma, FAISS, SQLite) ---
+chroma_db/
+faiss_index/
+*.sqlite3
+*.db
+
+# --- LangChain / LangSmith / HuggingFace Local Caches ---
+.langchain/
+.cache/
+models/
+
+# --- IDE & OS Specific ---
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

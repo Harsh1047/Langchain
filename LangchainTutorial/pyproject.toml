@@ -1,0 +1,21 @@
+[project]
+name = "langchaintutorial"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Harsh1047", email = "jainharsh1047@gmail.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "langchain>=1.7.0",
+    "langchain-core>=1.9.5",
+    "load-dotenv>=0.1.0",
+]
+
+[project.scripts]
+langchaintutorial = "langchaintutorial:main"
+
+[build-system]
+requires = ["uv_build>=0.13.15,<0.14.0"]
+build-backend = "uv_build"
